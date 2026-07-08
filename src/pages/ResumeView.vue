@@ -1,29 +1,63 @@
 <script setup lang="ts">
 import { Icon } from '@iconify/vue'
 
+const summary =
+  'Full-stack developer with hands-on experience in cybersecurity-focused environments, combining software engineering with a Master’s in Cybersecurity. Proficient in Ruby on Rails, Java (Spring), Golang, React and Vue.js, with practical experience in penetration testing, threat analysis and CTF challenges.'
+
 const experience = [
   {
-    role: 'Senior Software Engineer',
-    company: 'Acme Corp',
-    period: '2023 — Present',
+    role: 'Software Developer',
+    company: 'Innovalia Association',
+    period: 'Feb 2023 — Present',
     points: [
-      'Led development of a high-throughput data pipeline serving 10M+ events/day.',
-      'Mentored two junior engineers and drove adoption of TypeScript across teams.',
+      'Developed full-stack solutions in a cybersecurity-focused environment: secure, scalable applications for threat detection, system integrity and real-time data processing.',
+      'Built and maintained web applications with Ruby on Rails and Java; dynamic UIs with React and Vue.js.',
+      'Contributed to backend microservices in Golang and Java, with unit testing in JUnit.',
+      'Standardized dev and deployment workflows with Docker; managed code review and CI/CD with Git, GitHub and GitLab in Agile/Scrum sprints.',
     ],
   },
   {
-    role: 'Software Engineer',
-    company: 'Startup Inc',
-    period: '2020 — 2023',
+    role: 'SOC Analyst',
+    company: 'Innovalia Association',
+    period: 'Oct 2023 — Present',
     points: [
-      'Built and shipped the company\'s public REST API and developer docs.',
-      'Reduced p95 latency by 40% through query optimization and caching.',
+      'Monitored and analyzed security events with SIEM tools, triaging threats and anomalies in real time.',
+      'Conducted incident response: threat containment, root-cause analysis and post-incident reporting.',
+      'Performed vulnerability assessments and worked with dev teams to embed security best practices into the SDLC.',
+    ],
+  },
+  {
+    role: 'ENS Implementation Specialist',
+    company: 'Innovalia Association',
+    period: 'Nov 2025 — Present',
+    points: [
+      'Led the technical implementation of security controls under Spain’s Esquema Nacional de Seguridad (ENS), targeting ALTA category certification.',
+      'Produced mandatory compliance documentation: security policies, hardening guides and risk treatment plans.',
+      'Coordinated with internal teams and external auditors on non-conformities and corrective action plans.',
+    ],
+  },
+  {
+    role: 'Full-Stack Developer (Bootcamp)',
+    company: 'Ironhack',
+    period: '2022',
+    points: [
+      'Designed a RESTful banking API in Java + Spring: authentication, account management and secure transaction handling with layered architecture.',
+      'Built TaskApp, a task-management web app with full CRUD, categories and filtering — Vue.js, Tailwind CSS and Supabase.',
     ],
   },
 ]
 
 const education = [
-  { degree: 'B.S. Computer Science', school: 'State University', period: '2016 — 2020' },
+  {
+    degree: 'M.Sc. Cybersecurity',
+    school: 'Immune Institute, Madrid',
+    period: '2024 — 2025',
+  },
+  {
+    degree: 'Certificate of Higher Education, Journalism',
+    school: 'Universidad Arturo Michelena',
+    period: '2014 — 2018',
+  },
 ]
 </script>
 
@@ -45,6 +79,8 @@ const education = [
         Download
       </a>
     </div>
+
+    <p class="mt-8 text-slate-600 dark:text-slate-400">{{ summary }}</p>
 
     <div class="mt-12 space-y-12">
       <div>
