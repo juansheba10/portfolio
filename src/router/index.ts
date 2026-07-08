@@ -48,7 +48,7 @@ const router = createRouter({
   },
 })
 
-const SITE_NAME = 'Your Name'
+const SITE_NAME = 'Juan Sebastián Soto'
 router.afterEach((to) => {
   const title = to.meta.title as string | undefined
   document.title = title ? `${title} · ${SITE_NAME}` : SITE_NAME

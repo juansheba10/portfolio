@@ -21,7 +21,7 @@ const links = [
   >
     <nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
       <RouterLink to="/" class="text-lg font-bold tracking-tight">
-        Your<span class="text-indigo-500">Name</span>
+        Juan<span class="text-indigo-500">Soto</span>
       </RouterLink>
 
       <div class="flex items-center gap-1">

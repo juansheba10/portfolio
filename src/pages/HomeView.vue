@@ -6,28 +6,30 @@ import { projects } from '@/data/projects'
 
 const featured = projects.filter((p) => p.featured)
 const skills = [
-  'TypeScript',
+  'JavaScript / TypeScript',
   'Vue',
-  'Node.js',
-  'PostgreSQL',
-  'Docker',
-  'AWS',
-  'Git',
-  'REST / GraphQL',
+  'React / Next.js',
+  'Java / Spring Boot',
+  'Ruby on Rails',
+  'Golang',
+  'Docker / CI-CD',
+  'Pentesting / SOC',
 ]
 </script>
 
 <template>
-  <!-- Hero -->
-  <section class="mx-auto max-w-5xl px-6 pt-20 pb-12">
+  <div>
+    <!-- Hero -->
+    <section class="mx-auto max-w-5xl px-6 pt-20 pb-12">
     <p class="font-mono text-sm text-indigo-500">Hi, my name is</p>
-    <h1 class="mt-3 text-4xl font-bold tracking-tight sm:text-6xl">Your Name.</h1>
+    <h1 class="mt-3 text-4xl font-bold tracking-tight sm:text-6xl">Juan Sebastián Soto.</h1>
     <h2 class="mt-2 text-3xl font-bold tracking-tight text-slate-500 sm:text-5xl dark:text-slate-400">
-      I build things for the web.
+      I build secure software for the web.
     </h2>
     <p class="mt-6 max-w-xl text-lg text-slate-600 dark:text-slate-400">
-      I'm a software engineer specializing in building accessible, performant web
-      applications. Currently focused on backend systems and developer tooling.
+      I'm a software engineer working across the stack — Vue and React on the
+      front end; Java, Rails and Go on the back — with a Master's in
+      Cybersecurity and day-to-day experience in a SOC.
     </p>
     <div class="mt-8 flex flex-wrap gap-3">
       <RouterLink
@@ -52,8 +54,13 @@ const skills = [
     <div class="mt-6 grid gap-8 sm:grid-cols-3">
       <div class="space-y-4 text-slate-600 sm:col-span-2 dark:text-slate-400">
         <p>
-          Replace this with a couple of paragraphs about your background, what you
-          enjoy building, and what you're looking for. Keep it conversational.
+          I'm Juan Sebastián Soto Fernández, a full-stack developer working in a
+          cybersecurity-focused environment — building applications for threat
+          detection and real-time data processing by day, and analyzing security
+          events as a SOC analyst. I hold a Master's in Cybersecurity and enjoy
+          CTF challenges, and my background in journalism keeps my documentation
+          sharp. Outside work I build personal projects — like a nutrition and
+          training tracker with an AI assistant — to keep learning in public.
         </p>
         <p>Here are a few technologies I've been working with recently:</p>
         <ul class="grid grid-cols-2 gap-2 font-mono text-sm">
@@ -82,4 +89,5 @@ const skills = [
       <ProjectCard v-for="project in featured" :key="project.slug" :project="project" />
     </div>
   </section>
+  </div>
 </template>
