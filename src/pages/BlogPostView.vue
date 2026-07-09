@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
-import { Icon } from '@iconify/vue'
+import IconArrowLeft from '~icons/lucide/arrow-left'
 import { getPost } from '@/data/posts'
 
 const props = defineProps<{ slug: string }>()
@@ -22,7 +22,7 @@ function formatDate(date: string) {
       to="/blog"
       class="inline-flex items-center gap-1 text-sm font-medium text-indigo-500 hover:underline"
     >
-      <Icon icon="lucide:arrow-left" class="size-4" />
+      <IconArrowLeft class="size-4" />
       Back to blog
     </RouterLink>
 

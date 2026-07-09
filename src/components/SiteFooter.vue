@@ -1,15 +1,16 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
+import IconGithub from '~icons/lucide/github'
+import IconLinkedin from '~icons/lucide/linkedin'
 
 const socials = [
-  { icon: 'lucide:github', href: 'https://github.com/juansheba10', label: 'GitHub' },
+  { icon: IconGithub, href: 'https://github.com/juansheba10', label: 'GitHub' },
   {
-    icon: 'lucide:linkedin',
+    icon: IconLinkedin,
     href: 'https://www.linkedin.com/in/juan-sebasti%C3%A1n-soto-fern%C3%A1ndez-b7ab401b3/',
     label: 'LinkedIn',
   },
-  // To publish an email address, add:
-  // { icon: 'lucide:mail', href: 'mailto:...', label: 'Email' },
+  // To publish an email address, add (import '~icons/lucide/mail'):
+  // { icon: IconMail, href: 'mailto:...', label: 'Email' },
 ]
 const year = new Date().getFullYear()
 </script>
@@ -30,7 +31,7 @@ const year = new Date().getFullYear()
           rel="noopener noreferrer"
           class="transition hover:text-indigo-500"
         >
-          <Icon :icon="s.icon" class="size-5" />
+          <component :is="s.icon" class="size-5" />
         </a>
       </div>
     </div>

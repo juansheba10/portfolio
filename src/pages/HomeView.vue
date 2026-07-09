@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
-import { Icon } from '@iconify/vue'
+import IconFileText from '~icons/lucide/file-text'
+import IconChevronRight from '~icons/lucide/chevron-right'
 import ProjectCard from '@/components/ProjectCard.vue'
 import { projects } from '@/data/projects'
 
@@ -42,7 +43,7 @@ const skills = [
         to="/resume"
         class="inline-flex items-center gap-2 rounded-md border border-slate-300 px-5 py-2.5 text-sm font-semibold transition hover:border-indigo-400 hover:text-indigo-500 dark:border-slate-700"
       >
-        <Icon icon="lucide:file-text" class="size-4" />
+        <IconFileText class="size-4" />
         Resume
       </RouterLink>
     </div>
@@ -65,7 +66,7 @@ const skills = [
         <p>Here are a few technologies I've been working with recently:</p>
         <ul class="grid grid-cols-2 gap-2 font-mono text-sm">
           <li v-for="skill in skills" :key="skill" class="flex items-center gap-2">
-            <Icon icon="lucide:chevron-right" class="size-4 text-indigo-500" />
+            <IconChevronRight class="size-4 text-indigo-500" />
             {{ skill }}
           </li>
         </ul>
