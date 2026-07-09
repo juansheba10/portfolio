@@ -7,7 +7,7 @@ const summary =
 const experience = [
   {
     role: 'Software Developer',
-    company: 'Innovalia Association',
+    company: 'Redborder',
     period: 'Feb 2023 — Present',
     points: [
       'Developed full-stack solutions in a cybersecurity-focused environment: secure, scalable applications for threat detection, system integrity and real-time data processing.',
@@ -18,7 +18,7 @@ const experience = [
   },
   {
     role: 'SOC Analyst',
-    company: 'Innovalia Association',
+    company: 'Redborder',
     period: 'Oct 2023 — Present',
     points: [
       'Monitored and analyzed security events with SIEM tools, triaging threats and anomalies in real time.',
@@ -28,7 +28,7 @@ const experience = [
   },
   {
     role: 'ENS Implementation Specialist',
-    company: 'Innovalia Association',
+    company: 'Redborder',
     period: 'Nov 2025 — Present',
     points: [
       'Led the technical implementation of security controls under Spain’s Esquema Nacional de Seguridad (ENS), targeting ALTA category certification.',
