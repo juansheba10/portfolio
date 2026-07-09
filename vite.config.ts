@@ -4,6 +4,7 @@ import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 import Markdown from 'unplugin-vue-markdown/vite'
 import MarkdownItShiki from '@shikijs/markdown-it'
+import Icons from 'unplugin-icons/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -20,6 +21,7 @@ export default defineConfig({
       },
     }),
     tailwindcss(),
+    Icons({ compiler: 'vue3' }),
   ],
   resolve: {
     alias: {

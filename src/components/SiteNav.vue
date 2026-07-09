@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { RouterLink } from 'vue-router'
-import { Icon } from '@iconify/vue'
+import IconSun from '~icons/lucide/sun'
+import IconMoon from '~icons/lucide/moon'
+import IconX from '~icons/lucide/x'
+import IconMenu from '~icons/lucide/menu'
 import { useTheme } from '@/composables/useTheme'
 
 const { theme, toggle } = useTheme()
@@ -43,7 +46,7 @@ const links = [
           :aria-label="`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`"
           @click="toggle"
         >
-          <Icon :icon="theme === 'dark' ? 'lucide:sun' : 'lucide:moon'" class="size-5" />
+          <component :is="theme === 'dark' ? IconSun : IconMoon" class="size-5" />
         </button>
 
         <button
@@ -52,7 +55,7 @@ const links = [
           aria-label="Toggle menu"
           @click="open = !open"
         >
-          <Icon :icon="open ? 'lucide:x' : 'lucide:menu'" class="size-5" />
+          <component :is="open ? IconX : IconMenu" class="size-5" />
         </button>
       </div>
     </nav>

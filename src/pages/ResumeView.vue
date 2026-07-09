@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
+import IconDownload from '~icons/lucide/download'
 
 const summary =
   'Full-stack developer with hands-on experience in cybersecurity-focused environments, combining software engineering with a Master’s in Cybersecurity. Proficient in Ruby on Rails, Java (Spring), Golang, React and Vue.js, with practical experience in penetration testing, threat analysis and CTF challenges.'
@@ -75,7 +75,7 @@ const education = [
         download
         class="inline-flex shrink-0 items-center gap-2 rounded-md bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-500"
       >
-        <Icon icon="lucide:download" class="size-4" />
+        <IconDownload class="size-4" />
         Download
       </a>
     </div>

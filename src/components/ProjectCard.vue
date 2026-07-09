@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
+import IconGithub from '~icons/lucide/github'
+import IconExternalLink from '~icons/lucide/external-link'
 import type { Project } from '@/data/projects'
 
 defineProps<{ project: Project }>()
@@ -20,7 +21,7 @@ defineProps<{ project: Project }>()
           :aria-label="`${project.title} source`"
           class="transition hover:text-indigo-500"
         >
-          <Icon icon="lucide:github" class="size-5" />
+          <IconGithub class="size-5" />
         </a>
         <a
           v-if="project.demo"
@@ -30,7 +31,7 @@ defineProps<{ project: Project }>()
           :aria-label="`${project.title} live demo`"
           class="transition hover:text-indigo-500"
         >
-          <Icon icon="lucide:external-link" class="size-5" />
+          <IconExternalLink class="size-5" />
         </a>
       </div>
     </div>
