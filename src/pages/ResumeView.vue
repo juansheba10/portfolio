@@ -14,6 +14,7 @@ const experience = [
       'Built and maintained web applications with Ruby on Rails and Java; dynamic UIs with React and Vue.js.',
       'Contributed to backend microservices in Golang and Java, with unit testing in JUnit.',
       'Standardized dev and deployment workflows with Docker; managed code review and CI/CD with Git, GitHub and GitLab in Agile/Scrum sprints.',
+      'Contributions are public: 160+ merged pull requests and ~500 commits across the open-source redBorder platform (github.com/redBorder).',
     ],
   },
   {

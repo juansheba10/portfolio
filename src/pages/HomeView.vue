@@ -58,10 +58,19 @@ const skills = [
           I'm Juan Sebastián Soto Fernández, a full-stack developer working in a
           cybersecurity-focused environment — building applications for threat
           detection and real-time data processing by day, and analyzing security
-          events as a SOC analyst. I hold a Master's in Cybersecurity and enjoy
-          CTF challenges, and my background in journalism keeps my documentation
-          sharp. Outside work I build personal projects — like a nutrition and
-          training tracker with an AI assistant — to keep learning in public.
+          events as a SOC analyst. Most of my professional work is open source:
+          I contribute daily to the
+          <a
+            href="https://github.com/redBorder"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-medium text-indigo-500 hover:underline"
+            >redBorder platform</a
+          >, with hundreds of public commits across its services, cookbooks and
+          web UI. I hold a Master's in Cybersecurity and enjoy CTF challenges,
+          and my background in journalism keeps my documentation sharp. Outside
+          work I build personal projects — like a nutrition and training tracker
+          with an AI assistant — to keep learning in public.
         </p>
         <p>Here are a few technologies I've been working with recently:</p>
         <ul class="grid grid-cols-2 gap-2 font-mono text-sm">

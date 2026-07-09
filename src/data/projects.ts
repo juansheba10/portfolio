@@ -12,6 +12,16 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: 'redborder',
+    title: 'redBorder Platform (professional)',
+    description:
+      'Open-source network visibility and cybersecurity platform I work on daily at Redborder. My contributions are public: 160+ merged pull requests and ~500 commits across the manager services, Chef cookbooks, web UI, Logstash pipelines and SELinux policies.',
+    stack: ['Ruby', 'Chef', 'Logstash', 'Linux'],
+    repo: 'https://github.com/redBorder',
+    demo: 'https://www.redborder.com',
+    featured: true,
+  },
+  {
     slug: 'ownhealthyapp',
     title: 'OwnHealthyApp',
     description:
@@ -27,7 +37,6 @@ export const projects: Project[] = [
       'A Java banking system built with Spring Boot. Supports multiple account types and user roles (admins, account holders, third parties) with account management, transaction handling, interest calculation, and secure authentication.',
     stack: ['Java', 'Spring Boot'],
     repo: 'https://github.com/juansheba10/RickAndMortyBank',
-    featured: true,
   },
   {
     slug: 'rick-and-morty-bank-web',
